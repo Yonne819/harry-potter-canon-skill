@@ -2,6 +2,8 @@
 
 一个面向《哈利·波特》同人创作与原著考据的 Codex Skill。它提供七本小说的逐章剧情索引、人物与世界观资料、时间线查询、设定连续性审查，以及原创人物补位流程。
 
+仓库地址：<https://github.com/Yonne819/harry-potter-canon-skill>
+
 > 本项目是粉丝制作的非官方参考工具，与 J.K. Rowling、Warner Bros. Discovery、Bloomsbury、Scholastic 或任何《哈利·波特》权利方无隶属关系。
 
 ## 功能
@@ -38,16 +40,16 @@
 PowerShell：
 
 ```powershell
-git clone <repository-url> "$env:USERPROFILE\.codex\skills\harry-potter-canon"
+git clone https://github.com/Yonne819/harry-potter-canon-skill.git "$env:USERPROFILE\.codex\skills\harry-potter-canon"
 ```
 
 macOS / Linux：
 
 ```bash
-git clone <repository-url> ~/.codex/skills/harry-potter-canon
+git clone https://github.com/Yonne819/harry-potter-canon-skill.git ~/.codex/skills/harry-potter-canon
 ```
 
-将 `<repository-url>` 替换为本仓库的 HTTPS 或 SSH 地址。克隆后，目标文件夹的名称必须是 `harry-potter-canon`。
+克隆后，目标文件夹的名称必须是 `harry-potter-canon`。如果仓库为私有状态，需要先完成 GitHub 身份验证。
 
 ## 使用
 
