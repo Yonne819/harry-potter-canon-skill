@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test and coverage output
+coverage/
+.nyc_output/
+
+# Local environment
+.env
+.env.*
+!.env.example

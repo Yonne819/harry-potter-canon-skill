@@ -1,0 +1,7 @@
+interface:
+  display_name: "哈利·波特原著考据"
+  short_description: "检索七部原著剧情、人物、设定，并辅助同人创作与连续性审查"
+  default_prompt: "Use $harry-potter-canon to verify a plot detail from the Harry Potter novels, cite its book and chapter, and distinguish it from non-canonical material."
+
+policy:
+  allow_implicit_invocation: true
